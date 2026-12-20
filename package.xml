@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Side Wheel Rotation</name>
+  <description>Use the horizontal scroll wheel (mouse side/thumb wheel) to rotate the FreeCAD 3D view: turntable about Z, Shift+X, Ctrl+Y.</description>
+  <version>0.2.0</version>
+  <date>2026-12-21</date>
+  <maintainer email="nils@u1.se">Nils Malmberg</maintainer>
+  <license file="LICENSE">MIT</license>
+  <url type="repository" branch="main">https://github.com/ilmal/freecad-horizonal-scroll-mod</url>
+  <url type="bugtracker">https://github.com/ilmal/freecad-horizonal-scroll-mod/issues</url>
+  <url type="readme">https://github.com/ilmal/freecad-horizonal-scroll-mod/blob/main/README.md</url>
+  <icon>Resources/icons/sidewheel.svg</icon>
+  <tag>mouse</tag>
+  <tag>navigation</tag>
+  <tag>3d-view</tag>
+
+  <content>
+    <workbench>
+      <name>SideWheelRotation</name>
+      <subdirectory>./</subdirectory>
+    </workbench>
+  </content>
+
+</package>
