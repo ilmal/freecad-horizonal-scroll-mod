@@ -6,10 +6,6 @@ precisely around a single axis instead of free-hand mouse dragging.
 
 ![Demo: side wheel rotating a turbofan engine model](Resources/images/demo.gif)
 
-The demo model is included as a FreeCAD macro:
-[`Resources/examples/turbofan_engine.FCMacro`](Resources/examples/turbofan_engine.FCMacro)
-(run it from **Macro → Macros**).
-
 ## Controls
 
 | Input | Rotation |
@@ -93,7 +89,6 @@ The addon is plain Python:
   preferences page.
 - `sidewheel/__init__.py` — event filter, rotation math and animator.
 - `sidewheel/preferences.ui` — preferences page.
-- `Resources/examples/turbofan_engine.FCMacro` — the demo model shown in the GIF.
 
 Rotation is applied as `Rotation(axis, angle) * camera_orientation`, which
 rotates the camera about a world axis while keeping the view's focal point
